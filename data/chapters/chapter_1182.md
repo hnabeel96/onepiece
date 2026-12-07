@@ -1,6 +1,6 @@
 # Chapter 1182: Zaza
 
-Arc: Elbaph Arc
+Volume: 116  |  Arc: Elbaph Arc
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1182 (CC-BY-SA)
 

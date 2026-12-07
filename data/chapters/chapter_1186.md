@@ -1,6 +1,6 @@
 # Chapter 1186: One More Time
 
-Arc: Elbaph Arc
+Volume: 116  |  Arc: Elbaph Arc
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1186 (CC-BY-SA)
 

@@ -1,6 +1,6 @@
 # Chapter 1181: God and Devil
 
-Arc: Elbaph Arc
+Volume: 116  |  Arc: Elbaph Arc
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1181 (CC-BY-SA)
 

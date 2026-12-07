@@ -1,6 +1,6 @@
 # Chapter 1184: We're All Bones When We Die
 
-Arc: Elbaph Arc
+Volume: 116  |  Arc: Elbaph Arc
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1184 (CC-BY-SA)
 

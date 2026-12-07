@@ -1,6 +1,6 @@
 # Chapter 1183: Good Morningyo
 
-Arc: Elbaph Arc
+Volume: 116  |  Arc: Elbaph Arc
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1183 (CC-BY-SA)
 

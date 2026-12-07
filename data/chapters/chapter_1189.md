@@ -1,6 +1,6 @@
 # Chapter 1189: King of the World
 
-Arc: Elbaph Arc
+Volume: 116  |  Arc: Elbaph Arc
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1189 (CC-BY-SA)
 

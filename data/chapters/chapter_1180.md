@@ -1,6 +1,6 @@
 # Chapter 1180: Omen
 
-Arc: Elbaph Arc
+Volume: 116  |  Arc: Elbaph Arc
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1180 (CC-BY-SA)
 

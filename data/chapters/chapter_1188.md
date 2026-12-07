@@ -1,6 +1,6 @@
 # Chapter 1188: Bohu
 
-Arc: Elbaph Arc  |  Release: 2026-07-17
+Volume: 116  |  Arc: Elbaph Arc  |  Release: 2026-07-17
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1188 (CC-BY-SA)
 

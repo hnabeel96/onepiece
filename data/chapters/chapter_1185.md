@@ -1,6 +1,6 @@
 # Chapter 1185: Mindja Own Beeswax
 
-Arc: Elbaph Arc
+Volume: 116  |  Arc: Elbaph Arc
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1185 (CC-BY-SA)
 

@@ -1,6 +1,6 @@
 # Chapter 1187: The Root of the Problem
 
-Arc: Elbaph Arc
+Volume: 116  |  Arc: Elbaph Arc
 
 Source: https://onepiece.fandom.com/wiki/Chapter_1187 (CC-BY-SA)
 
